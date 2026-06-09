@@ -6,7 +6,10 @@ Bài viết này là món quà nhỏ đầu tiên tao muốn dành tặng cho ch
 Duật Vân , cái tên thật quen thuộc và được nhắc đi nhắc lại rất nhiều lần trong suốt 2 năm cấp 2 còn lại của tao . Nhóm được sinh ra một cách vô cùng tình cơ thôi , hè năm lớp 7 tao và Quân có chung 1 server discord từ đó giúp Quân quen được 1 người anh tên Gia Khánh ( hay anh Gia tao gọi quen vậy hơn ) ông ấy có hỏi bọn tao rằng có tên nhóm gì ko ? Bọn t chỉ thản nhiên trả lời là không vì nhóm anh em mình chơi vui thôi không cần tên , nhưng vì muốn nhận diện bọn tao trong server discord TOH ( the Opera House - một server khác ) nên buộc bọn tao phải nghĩ tên cho nhóm 
 - Một thời gian suy nghĩ , tao đã lựa chọn màu cho nhóm và Quân người đã đưa ra cái tên " Duật Vân " cùng biểu tượng " :four_leaf_clover:  " cỏ bốn lá , nó cũng là hình ảnh , ý nghĩa của nhóm Duật Vân chúng ta - Một đám mây ngũ sắc sặc sỡ , đẹp đẽ và trần đầy may mắn 
 Sau khi chốt xong tên nhóm và biểu tượng , bọn tao  đã khai sinh ra " Duật Vân " từ đó... hành trình bắt đầu từ đây . Dần dần các thành viên đầu tiên của nhóm gia nhập Hùng , Hải tham gia nhóm . Nhưng lúc ấy bọn tao chỉ nghĩ rằng đây là cách phân biệt anh em trong lớp với nhau thôi chứ chưa thật sự quan tâm đến ý nghĩa thật sự của nhóm :D 
-<img width="148" height="197" alt="3 ae vui đéc" src="https://github.com/user-attachments/assets/e7592aec-7c0b-4460-bf11-aaf8289ad293" /> ( bức ảnh này được chụp sau khi Hải gia nhập Duật Vân )
+
+<img width="148" height="197" alt="3 ae vui đéc" src="https://github.com/user-attachments/assets/e7592aec-7c0b-4460-bf11-aaf8289ad293" /> 
+
+( bức ảnh này được chụp sau khi Hải gia nhập Duật Vân )
 
 Khi lên lớp 8 , tao -Hùng và Hải đã cùng nhau liên thủ , tham gia server minecraft " TOH -2024 " của anh Gia và thành công xây dựng rất nhiều công trình đặc sắc ! Một trong số đó là một công trình kì công nhất bọn tao từng thực hiện 
 <img width="1366" height="768" alt="451894378-c39a23c0-144d-4ac3-ab30-6ea9f80af301" src="https://github.com/user-attachments/assets/020aea6d-eab2-4d38-b958-8507722e9007" /> 
