@@ -11,7 +11,7 @@ Sau khi chốt xong tên nhóm và biểu tượng , bọn tao  đã khai sinh r
 
 ( bức ảnh này được chụp sau khi Hải gia nhập Duật Vân )
 
-Khi lên lớp 8 , tao -Hùng và Hải đã cùng nhau liên thủ , tham gia server minecraft " TOH -2024 " của anh Gia và thành công xây dựng rất nhiều công trình đặc sắc ! Một trong số đó là một công trình kì công nhất bọn tao từng thực hiện 
+Khi lên lớp 8 , tao-Hùng và Hải đã cùng nhau liên thủ , tham gia server minecraft " TOH -2024 " của anh Gia và thành công xây dựng rất nhiều công trình đặc sắc ! Một trong số đó là một công trình kì công nhất bọn tao từng thực hiện 
 <img width="1366" height="768" alt="451894378-c39a23c0-144d-4ac3-ab30-6ea9f80af301" src="https://github.com/user-attachments/assets/020aea6d-eab2-4d38-b958-8507722e9007" /> 
 ( Hình ảnh lăng Bác đang trong quá trình xây dựng - Sorry tao làm mất ảnh hoàn chỉnh rồi )
 
