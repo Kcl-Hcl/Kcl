@@ -39,3 +39,18 @@ Chúng tôi đã trải qua kì thi tuyển sinh vào 10 và thật sự cậu �
 ( Bức ảnh đêm đầu tiên chúng tôi ngủ nhà nhau và tâm sự chuyện tình cảm như 2 thk đàn ông )
 
 -GIA PHÚC- Người bạn đầu tiên cũng là người bạn " cuối cùng " của tôi 
+
+- Cậu ấy là người bạn đầu tiền tôi gặp trong ngày nhận lớp , cũng là người đã kiên nhẫn nghe hết toàn bộ nhũng kiến thúc khoa học mà tôi học lỏm  từ bộ phim tôi yêu thích khi ấy là " Dr Stone " , cậu ấy không cảm thấy phiền cũng không khó hiểu như bao người mà ngược lại cậu ấy cảm thấy vui vẻ và tò mò trước nhũng kiến thức ấy , cùng tôi bàn tán về nó . Sau ngày nhận lớp , chúng tôi chính thức đi học ngày đầu tiên trong năm lớp 6 tôi và cậu ấy đã rất may mắn khi được ngồi cạnh nhau
+
+- Chúng tôi đã nói chuyện rất nhiều mà không chú tâm vào việc học , tôi vẫn nhớ ngày hôm đó chúng tôi học tiết toán đầu tiên trong năm , cô cho chúng tôi vẽ một hình tam giác nào đó tôi cũng không nhớ ,nhưng chẳng biết thế nào đứa con gái ngồi cạnh tôi nó lại vẽ y như chiếc đồng hồ cát . Tôi không hiểu vì sao điều đó là khiến cho tôi cảm thấy buồn cười và rồi Phúc cạnh đó cười theo như một chuỗi Domino . Kết quả  cũng không quá bất ngờ khi chúng tôi bị phát đứng góc cả tiết 
+
+- Chút kỉ niệm là vậy nhưng mối quan hệ của chúng tôi chỉ nằm trong giai đoạn lớp 6 mà thôi , sang năm chúng tôi gần như không nói chuyện cũng không đồng hành cùng nhau . Cho tới khi một người bạn mới vào lớp và bạn ấy có tình cảm đặc biệt với Phúc nhưng với cái tên này khi ấy nó không quan tâm tình cảm ấy là cái gì đâu -_- chỉ chăm chăm việc đi net hằng ngày mà thôi
+
+- Để rồi Phúc , tôi , bạn ấy và một bạn nữ khác cùng một số thành viên khác đã tạo nên một nhóm messenger phục vụ cho việc chơi roblox cùng nhau . Chúng tôi đã có một quãng thời gian với nhau cho tới khi một trong số thành viên trong nhóm có những xích mích về chuyện tình cảm , ngặt nỗi vấn đề của drama ấy lại chính là Phúc nhưng Phúc lại không thể xuất hiện . Cuối cùng khi nó đã online trở lại thì mọi chuyện đã xong xuôi 
+
+- Đến năm lớp 8 cô bạn ấy đã chính thúc tỏ tình Phúc và tôi đã bất đắc gì trở thành quân sĩ cho cu cậu này , từ đó giúp thằng bé mạnh mẽ trở thành bạn trai cô bạn đó . Mối tình của họ quả thật rất ngọt ngào cũng khiến tôi cảm thấy ngưỡng mộ họ hơn , cả 2 người họ rất trân trọng lẫn nhau đến nỗi Phúc đã dần hình thành một cảm xúc đố kỵ , bao bọc cô bạn ấy . Đó không phải một điều gì đó quá xấu xa nhưng đôi lúc có thể dễ gây tổn thương đến bạn bè của mình , điều đó lo nhất thật sự đã xảy ra
+
+- Khi không chỉ tôi mà còn có 1 cậu bạn khác do chút hiểu lầm mà đã bị Phúc đánh không thương tiếc , lần đó thật đáng sợ nhưng tôi hoàn toàn cảm thông cho hành động đó của cậu ấy vì chúng tôi tôn trọng tình cảm của Phúc . Để rồi mọi chuyện cứ tiếp diễn cho tới năm lớp 9 mối tình đó đã kết thúc nhưng cũng tạo thêm một cơ hội mới cho chúng tôi xích lại gần nhau hon 
+
+
+
