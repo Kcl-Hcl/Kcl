@@ -36,3 +36,4 @@ Chúng tôi đã trải qua kì thi tuyển sinh vào 10 và thật sự cậu �
 <img width="1280" height="962" alt="z7253239761433_927fe6eec986d42668ce138d56436b9d" src="https://github.com/user-attachments/assets/9fbd7eda-7afb-4e04-9c47-15f9fc26c1fd" />
 ( Bức ảnh đêm đầu tiên chúng tôi ngủ nhà nhau và tâm sự chuyện tình cảm như 2 thk đàn ông )
 
+-GIA PHÚC- Người bạn đầu tiên cũng là người bạn " cuối cùng " của tôi 
